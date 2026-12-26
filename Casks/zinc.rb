@@ -1,6 +1,6 @@
 cask "zinc" do
-  version "0.9.2"
-  sha256 "ca47d905494356ef72bd09e453c534e5cb890f263f6548f472251311a3ba656f"
+  version "0.9.3"
+  sha256 "c8d854de540ec3d919a24c6c6e1e0f9a3aae91eb6d190bd158d578a11494e64c"
 
   url "https://github.com/ABorakati/zinc/releases/download/v#{version}/Zinc-osx-arm64-Portable.zip"
   name "Zinc"
@@ -12,6 +12,7 @@ cask "zinc" do
   depends_on macos: :ventura
 
   app "Zinc.app"
+  binary "#{appdir}/Zinc.app/Contents/MacOS/zinc"
 
   caveats <<~EOS
     Zinc is not notarized yet. If macOS blocks it, open
