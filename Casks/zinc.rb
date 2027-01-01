@@ -1,6 +1,6 @@
 cask "zinc" do
-  version "0.10.0"
-  sha256 "d565131d3fe61ec6528c23200b1cc09ae80812a732b8d098a4dbb4027ed73c56"
+  version "0.10.1"
+  sha256 "c65d2755ab916872c77e3fc8a7df613f3f8879dda3c041a0f353360324e637a2"
 
   url "https://github.com/ABorakati/zinc/releases/download/v#{version}/Zinc-osx-arm64-Portable.zip"
   name "Zinc"
